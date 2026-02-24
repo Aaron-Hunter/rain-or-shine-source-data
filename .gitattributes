@@ -1,0 +1,4 @@
+map-source-data/* filter=lfs diff=lfs merge=lfs -text
+map-source-data/** filter=lfs diff=lfs merge=lfs -text
+map-source-data/lds-nz-addresses-GPKG-ESPG3857/* filter=lfs diff=lfs merge=lfs -text
+map-source-data/lds-nz-addresses-GPKG-ESPG3857/** filter=lfs diff=lfs merge=lfs -text
